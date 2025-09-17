@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Balones Fut</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      /* Fondo de balones de futbol repetidos */
+      background: url('https://img.icons8.com/emoji/96/soccer-ball-emoji.png') repeat;
+      background-size: 80px 80px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 2.2rem;
+      color: #2003f8;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.25);
+    }
+
+    .stage {
+      padding: 18px;
+      border-radius: 22px;
+      background: #ffffff;
+      box-shadow:
+        0 22px 64px rgba(16,24,40,.10),
+        0 2px 10px rgba(16,24,40,.06);
+    }
+
+    #canvas {
+      display: block;
+      width: 1140px;
+      height: 660px;
+      border-radius: 18px;
+      outline: 1px solid rgba(13,18,28,.06);
+    }
+
+    footer {
+      margin-top: 12px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #f00f0f;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+  <h1>⚽ BALONES FUT ⚽</h1>
+
+  <div class="stage">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <footer>
+    Programador: Daniel Rodriguez Del Valle
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
+
